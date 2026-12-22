@@ -1,0 +1,21 @@
+model: yolo11n-seg.pt
+data: data/processed/ctvg_v2/data.yaml
+common:
+  device: 0
+  imgsz: 640
+  batch: 8
+  workers: 2
+  seed: 42
+  amp: true
+  cache: false
+  plots: true
+profiles:
+  smoke:
+    name: exp000_smoke
+    epochs: 3
+    fraction: 0.1
+  baseline:
+    name: exp001_baseline
+    epochs: 100
+    fraction: 1.0
+    patience: 20
