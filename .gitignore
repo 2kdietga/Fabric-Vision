@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# Datasets
+data/raw/
+data/processed/
+data/real/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Training results
+runs/
+experiments/
+
+# Outputs
+outputs/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# System
+Thumbs.db
+.DS_Store
